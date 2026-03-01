@@ -1,0 +1,19 @@
+📊 Dashboard en Python con datos oficiales del INE (EPHC 2022–2024)
+
+Desarrollé un dashboard interactivo (Streamlit + Plotly) para analizar la cobertura de seguro médico en Paraguay, con foco en lectura rápida y segmentación práctica.
+
+Incluye:
+✅ Filtro de **Año** (selección única)  
+✅ Comparación **Urbana vs Rural**  
+✅ Ranking por **Departamentos**  
+✅ Estandarización de categorías (unificación de **IPS**)  
+✅ KPIs ejecutivos + visualizaciones con etiquetas de %  
+
+📚 Fuente de datos:
+INE – Encuesta Permanente de Hogares Continua 2022–2024 (Anual).  
+Factores de ponderación ajustados a las nuevas estimaciones y proyecciones (revisión 2025).  
+Nota: ( ) estimación basada en < 30 casos muestrales.
+
+Si querés ver el repo o adaptar este enfoque para datos empresariales (ventas, RRHH, salud, logística), escribime.
+
+#Python #Streamlit #Plotly #DataAnalytics #DataViz #BusinessIntelligence #Paraguay #INE
