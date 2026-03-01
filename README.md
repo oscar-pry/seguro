@@ -85,3 +85,4 @@ El archivo incluye:
 
 ## ✍️ Texto sugerido para LinkedIn (ES-PY)
 *(Ver `linkedin_post.txt`)*
+# seguro
